@@ -13,4 +13,4 @@ Laptop (Chrome or Edge): install icon in the address bar.
 YOUR DATA
 Stored only on each device. Move it with Export Data / Import Data.
 Export regularly: clearing browser data erases your records.
-Google Calendar live sync does not work here; .ics import does.
+Google Calendar live sync does not work here; .ics import does..
